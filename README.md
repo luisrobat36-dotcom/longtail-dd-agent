@@ -4,7 +4,7 @@
 
 Built for the **"Long Tail: AI Agents" track: Superteam × CoinGecko (Solana)**.
 
-Live demo: _(Vercel URL added after deploy)_
+**Live demo:** https://longtail-dd-agent.vercel.app · API: https://longtail-dd-agent.vercel.app/api/analyze?q=BONK
 
 ---
 
